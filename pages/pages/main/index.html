@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Manager</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./index.css">
+</head>
+
+<body>
+  <div class="option-layout">
+    <aside class="option-sidebar">
+      <div class="brand">
+        <h1>Admin</h1>
+        <p>Quản lý cửa hàng thời trang</p>
+      </div>
+
+      <nav class="option-nav">
+        <button type="button" class="nav-item active" data-view="dashboard">Dashboard</button>
+        <button type="button" class="nav-item" data-view="customers">Khách Hàng</button>
+        <button type="button" class="nav-item" data-view="products">Sản Phẩm</button>
+        <button type="button" class="nav-item" data-view="promotions">Khuyến Mãi</button>
+        <button type="button" class="nav-item" data-view="settings">Cài Đặt</button>
+      </nav>
+
+      <div class="sidebar-foot">
+        <div class="avatar">A</div>
+        <div class="user-meta">
+          <p>Admin</p>
+          <span>admin@fashion.vn</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="option-main">
+      <iframe id="content-frame" title="Nội dung quản lý"></iframe>
+    </main>
+  </div>
+
+  <script src="./app-api.js"></script>
+  <script src="./option.js"></script>
+</body>
+
+</html>

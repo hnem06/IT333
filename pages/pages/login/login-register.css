@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f2f2f2;
+}
+
+.khung-chua {
+    width: 100%;
+    max-width: 850px;
+    padding: 20px;
+}
+
+.hop-bieu-mau {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.bieu-mau {
+    width: 350px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #ddd;
+}
+
+h2 {
+    text-align: center;
+}
+
+.o-nhap {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input,
+.nut {
+    width: 100%;
+    padding: 10px;
+}
+
+.nut {
+    border: none;
+    background: #333;
+    color: white;
+    cursor: pointer;
+}
+
+.van-ban-chuyen {
+    text-align: center;
+}
