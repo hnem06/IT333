@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Manager</title>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="./product.css" />
+</head>
+
+<body>
+    <main class="product-main">
+        <header class="content-header">
+            <div>
+                <h1>Sản Phẩm</h1>
+                <p>Quản lý kho hàng và danh mục thời trang FW24</p>
+            </div>
+            <button class="add-product-button" type="button">
+                <span class="add-product-sign">+</span>
+                <span>Thêm Sản Phẩm</span>
+            </button>
+        </header>
+
+        <div class="filter-toolbar">
+            <label class="filter-search">
+                <span>🔍</span>
+                <input type="text" placeholder="Tìm tên sản phẩm hoặc SKU..." aria-label="Tìm kiếm sản phẩm" />
+            </label>
+
+            <div class="filter-field">
+                <label for="filter-category">Danh Mục:</label>
+                <select id="filter-category">
+                    <option value="all">Tất cả</option>
+                    <option value="outerwear">Outerwear</option>
+                    <option value="tops">Tops</option>
+                    <option value="accessories">Accessories</option>
+                </select>
+            </div>
+
+            <div class="filter-field">
+                <label for="filter-status">Trạng thái:</label>
+                <select id="filter-status">
+                    <option value="all">Tất cả</option>
+                    <option value="in-stock">Còn Hàng</option>
+                    <option value="low-stock">Sắp Hết Hàng</option>
+                    <option value="out-stock">Hết Hàng</option>
+                </select>
+            </div>
+
+            <button type="button" class="filter-button" aria-label="Bộ lọc nâng cao">☰</button>
+        </div>
+
+        <div class="table-container">
+            <table class="product-list-table">
+                <thead>
+                    <tr>
+                        <th>Hình ảnh</th>
+                        <th>Tên Sản Phẩm</th>
+                        <th>SKU</th>
+                        <th>Danh Mục</th>
+                        <th>Giá</th>
+                        <th>Tồn Kho</th>
+                        <th>Trạng Thái</th>
+                        <th>Hành Động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><img class="product-image" src="https://picsum.photos/seed/product1/96/96"
+                                alt="Product 1" /></td>
+                        <td>
+                            <p class="product-name">Product 1</p>
+                            <p class="product-meta">Beige / Cotton Blend</p>
+                        </td>
+                        <td class="product-sku">SKU123</td>
+                        <td>Outerwear</td>
+                        <td class="product-price">$199.99</td>
+                        <td>10</td>
+                        <td><span class="badge in-stock">IN STOCK</span></td>
+                        <td>
+                            <div class="action-button">
+                                <select id="row-action-button">
+                                    <option value="edit">Sửa</option>
+                                    <option value="delete">Xóa</option>
+                                </select>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+            <div class="table-bottom">
+                <p>Hiển thị 1-10 trong số 482 sản phẩm</p>
+                <div class="pagination">
+                    <button type="button" class="page-btn">‹</button>
+                    <button type="button" class="page-btn active">1</button>
+                    <button type="button" class="page-btn">2</button>
+                    <button type="button" class="page-btn">3</button>
+                    <span class="dots">...</span>
+                    <button type="button" class="page-btn">49</button>
+                    <button type="button" class="page-btn">›</button>
+                </div>
+            </div>
+        </div>
+        <div class="summary-grid">
+            <div class="summary-card">
+                <p class="summary-label">Tổng giá trị kho</p>
+                <p class="summary-value">2.45 tỷ</p>
+                <div class="mini-bar-group">
+                    <span style="height: 22px;"></span>
+                    <span style="height: 30px;"></span>
+                    <span style="height: 44px;"></span>
+                    <span style="height: 34px;"></span>
+                    <span style="height: 16px;"></span>
+                </div>
+            </div>
+
+            <div class="summary-card">
+                <p class="summary-label">Sản phẩm sắp hết</p>
+                <p class="summary-value summary-warning">14 <span>+2 hôm nay</span></p>
+            </div>
+
+            <div class="summary-card">
+                <p class="summary-label">Tỷ lệ luân chuyển</p>
+                <p class="summary-value">68% <span class="summary-positive">↑ 4% tháng này</span></p>
+            </div>
+        </div>
+
+        <button class="floating-cart-button" type="button" aria-label="Mở giỏ hàng">🛒</button>
+    </main>
+</body>
+
+</html>

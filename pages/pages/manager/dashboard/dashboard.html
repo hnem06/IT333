@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Quản Lý Cửa Hàng</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./dashboard.css">
+</head>
+
+<body>
+  <main class="main">
+    <div class="topbar">
+      <div>
+        <h2>Dashboard</h2>
+        <p>Chào mừng trở lại!</p>
+        <p>Đây là tổng quan hôm nay.</p>
+      </div>
+      <div class="topbar-actions">
+        <button class="btn btn-primary" onclick="goToProducts()">Đi tới Sản Phẩm</button>
+      </div>
+    </div>
+
+    <!-- STATS -->
+    <div class="stats-grid">
+      <div class="stat-card">
+        <div class="stat-icon">
+          <img src="../../../assets/person.png" alt="Avatar">
+        </div>
+        <div class="stat-label">Tổng Khách Hàng</div>
+        <div class="stat-value">1,284</div>
+        <div class="stat-change up">↑ 12% so với tháng trước</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">
+          <img src="../../../assets/money.png" alt="Money">
+        </div>
+        <div class="stat-label">Doanh Thu Tháng</div>
+        <div class="stat-value">84.5M</div>
+        <div class="stat-change up">↑ 8.3% so với tháng trước</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">
+          <img src="../../../assets/package.png" alt="Package">
+        </div>
+        <div class="stat-label">Đơn Hàng Hôm Nay</div>
+        <div class="stat-value">47</div>
+        <div class="stat-change down">↓ 3% so với hôm qua</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-icon">
+          <img src="../../../assets/product.png" alt="Product">
+        </div>
+        <div class="stat-label">Sản Phẩm Tồn Kho</div>
+        <div class="stat-value">312</div>
+        <div class="stat-change up">↑ 5 sản phẩm mới</div>
+      </div>
+    </div>
+
+    <!-- BOTTOM GRID -->
+    <div class="bottom-grid">
+      <!-- ORDERS TABLE -->
+      <div class="panel">
+        <div class="panel-header">
+          <h3>Đơn Hàng Gần Đây</h3>
+          <a href="#">Xem tất cả →</a>
+        </div>
+
+        <!-- Mini Chart -->
+        <div class="chart-section">
+          <div class="chart-bars">
+            <div class="bar-wrap">
+              <div class="bar" style="height:45px" title="T2"></div><span class="bar-label">T2</span>
+            </div>
+            <div class="bar-wrap">
+              <div class="bar" style="height:70px" title="T3"></div><span class="bar-label">T3</span>
+            </div>
+            <div class="bar-wrap">
+              <div class="bar" style="height:55px" title="T4"></div><span class="bar-label">T4</span>
+            </div>
+            <div class="bar-wrap">
+              <div class="bar" style="height:90px" title="T5"></div><span class="bar-label">T5</span>
+            </div>
+            <div class="bar-wrap">
+              <div class="bar" style="height:65px" title="T6"></div><span class="bar-label">T6</span>
+            </div>
+            <div class="bar-wrap">
+              <div class="bar" style="height:80px;background:linear-gradient(180deg,#f857a6,rgba(248,87,166,.3))"
+                title="T7"></div><span class="bar-label">T7</span>
+            </div>
+            <div class="bar-wrap">
+              <div class="bar" style="height:50px" title="CN"></div><span class="bar-label">CN</span>
+            </div>
+          </div>
+        </div>
+
+        <table>
+          <thead>
+            <tr>
+              <th>Mã ĐH</th>
+              <th>Khách Hàng</th>
+              <th>Sản Phẩm</th>
+              <th>Tổng Tiền</th>
+              <th>Trạng Thái</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#DH001</td>
+              <td>Nguyễn Văn An</td>
+              <td>Áo Polo Nam</td>
+              <td>350.000đ</td>
+              <td><span class="badge badge-green">Hoàn thành</span></td>
+            </tr>
+            <tr>
+              <td>#DH002</td>
+              <td>Trần Thị Bình</td>
+              <td>Váy Công Sở</td>
+              <td>520.000đ</td>
+              <td><span class="badge badge-yellow">Đang giao</span></td>
+            </tr>
+            <tr>
+              <td>#DH003</td>
+              <td>Lê Hoàng Cường</td>
+              <td>Quần Jeans</td>
+              <td>420.000đ</td>
+              <td><span class="badge badge-green">Hoàn thành</span></td>
+            </tr>
+            <tr>
+              <td>#DH004</td>
+              <td>Phạm Thị Dung</td>
+              <td>Áo Khoác</td>
+              <td>780.000đ</td>
+              <td><span class="badge badge-red">Đã huỷ</span></td>
+            </tr>
+            <tr>
+              <td>#DH005</td>
+              <td>Hoàng Minh Đức</td>
+              <td>Set Bộ Nữ</td>
+              <td>650.000đ</td>
+              <td><span class="badge badge-yellow">Đang giao</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </main>
+</body>
+
+</html>
